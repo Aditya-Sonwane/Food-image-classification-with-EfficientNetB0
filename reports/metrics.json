@@ -1,0 +1,13 @@
+{
+  "model": "EfficientNetB0",
+  "dataset": "Food-101",
+  "classes": 101,
+  "image_size": 224,
+  "test_metrics": {
+    "accuracy": 0.7883168458938599,
+    "loss": 1.2097489833831787,
+    "top5_accuracy": 0.9485940337181091
+  },
+  "train_accuracy": 0.747312068939209,
+  "validation_accuracy": 0.7395379543304443
+}
